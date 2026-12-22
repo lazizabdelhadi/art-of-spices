@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --spice-dark: #24140e;
+  --spice-chocolate: #382015;
+  --spice-saffron: #d98222;
+  --spice-turmeric: #e8aa35;
+  --spice-cream: #f6e9d2;
+  --spice-beige: #d8be99;
+  --spice-olive: #657447;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--spice-dark);
+  color: var(--spice-cream);
+}
+
+body {
+  background-color: var(--spice-dark);
+  color: var(--spice-cream);
+  overflow-x: hidden;
+  font-feature-settings: "kern" 1;
+}
+
+/* Custom warm spice scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1b0f0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d98222, #657447);
+  border-radius: 9999px;
+  border: 2px solid #1b0f0a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e8aa35;
+}
+
+/* Subtle spice market grain overlay using pure CSS SVG noise */
+.spice-grain {
+  background-image: radial-gradient(
+      rgba(232, 170, 53, 0.04) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(246, 233, 210, 0.03) 1px, transparent 0);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
+}
+
+/* Warm ornate divider */
+.spice-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(216, 190, 153, 0.25) 25%,
+    rgba(232, 170, 53, 0.7) 50%,
+    rgba(216, 190, 153, 0.25) 75%,
+    transparent 100%
+  );
+}
+
+/* Gold metallic text highlight */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f6e9d2 0%, #e8aa35 48%, #d98222 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
