@@ -1,5 +1,5 @@
 import React from "react";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, MapPin } from "lucide-react";
 import { BrandCrestSvg } from "@/components/animations/SpiceBotanicals";
 import { NAV_LINKS, SITE_CONFIG } from "@/config/site";
 
@@ -89,22 +89,6 @@ export function Footer() {
               <span dir="ltr">{SITE_CONFIG.links.instagramHandle}</span>
               <span>على Instagram</span>
             </a>
-
-            <div className="flex items-center gap-2.5 text-sm text-spice-beige/80">
-              <Phone className="h-4 w-4 shrink-0 text-spice-turmeric" />
-              <span>
-                {SITE_CONFIG.contact.phone ||
-                  "رقم الهاتف: يُضبط من إعدادات البيئة (.env.local)"}
-              </span>
-            </div>
-
-            <div className="flex items-center gap-2.5 text-sm text-spice-beige/80">
-              <Mail className="h-4 w-4 shrink-0 text-spice-turmeric" />
-              <span>
-                {SITE_CONFIG.contact.email ||
-                  "البريد الإلكتروني: يُضبط من إعدادات البيئة (.env.local)"}
-              </span>
-            </div>
           </div>
         </div>
 
