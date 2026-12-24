@@ -7,6 +7,7 @@ import { OrderSection } from "@/components/order/OrderSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { InstagramSection } from "@/components/sections/InstagramSection";
 import { LocationSection } from "@/components/sections/LocationSection";
 import { OffersSection } from "@/components/sections/OffersSection";
 import { ProductsSection } from "@/components/sections/ProductsSection";
@@ -32,6 +33,7 @@ export default function HomePage() {
         <WhyUsSection />
         <LocationSection />
         <SocialSection />
+        <InstagramSection />
         <FaqSection />
       </main>
 
