@@ -1,5 +1,5 @@
 import React from "react";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { BrandCrestSvg } from "@/components/animations/SpiceBotanicals";
 import { NAV_LINKS, SITE_CONFIG } from "@/config/site";
 
@@ -77,6 +77,17 @@ export function Footer() {
               </span>
               <span dir="ltr">{SITE_CONFIG.links.tiktokHandle}</span>
               <span>على TikTok</span>
+            </a>
+
+            <a
+              href={SITE_CONFIG.links.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2.5 text-sm transition-colors hover:text-spice-turmeric"
+            >
+              <Instagram className="h-4 w-4 shrink-0 text-spice-turmeric" />
+              <span dir="ltr">{SITE_CONFIG.links.instagramHandle}</span>
+              <span>على Instagram</span>
             </a>
 
             <div className="flex items-center gap-2.5 text-sm text-spice-beige/80">

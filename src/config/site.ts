@@ -10,6 +10,8 @@ export const SITE_CONFIG = {
     googleMapsEmbedUrl: process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL?.trim() || "",
     tiktokUrl: "https://www.tiktok.com/@artofspices147741?_r=1&_t=ZS-9CRsWaBHcii",
     tiktokHandle: "@artofspices147741",
+    instagramUrl: "https://www.instagram.com/art_of_spices_22/",
+    instagramHandle: "@art_of_spices_22",
   },
   contact: {
     phone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "",

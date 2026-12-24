@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, ShoppingBag, X } from "lucide-react";
+import { Instagram, Menu, ShoppingBag, X } from "lucide-react";
 import { BrandCrestSvg } from "@/components/animations/SpiceBotanicals";
 import { NAV_LINKS, SITE_CONFIG } from "@/config/site";
 import { useCart } from "@/context/CartContext";
@@ -63,8 +63,19 @@ export function Navbar() {
           ))}
         </nav>
 
-        {/* Actions: Cart + Mobile Menu Toggle */}
+        {/* Actions: Social + Cart + Mobile Menu Toggle */}
         <div className="flex items-center gap-3">
+          <a
+            href={SITE_CONFIG.links.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`حساب ${SITE_CONFIG.brandNameEn} على Instagram (${SITE_CONFIG.links.instagramHandle})`}
+            title={`Instagram ${SITE_CONFIG.links.instagramHandle}`}
+            className="hidden lg:inline-flex h-10 w-10 items-center justify-center rounded-full border border-spice-turmeric/35 bg-spice-chocolate/80 text-spice-turmeric transition hover:border-spice-turmeric hover:bg-spice-chocolate hover:text-spice-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-spice-turmeric"
+          >
+            <Instagram className="h-4 w-4" />
+          </a>
+
           <motion.button
             type="button"
             onClick={() => setIsCartOpen(true)}
@@ -116,6 +127,28 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
+
+              {/* Social Media Section */}
+              <div className="mt-2 border-t border-spice-turmeric/15 pt-3 px-2">
+                <p className="px-2 pb-2 text-xs font-semibold text-spice-beige/75">
+                  تواصلوا معنا
+                </p>
+                <a
+                  href={SITE_CONFIG.links.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center justify-between rounded-xl border border-spice-turmeric/25 bg-spice-chocolate/55 px-4 py-3 text-sm font-medium text-spice-cream transition hover:border-spice-turmeric hover:text-spice-turmeric"
+                >
+                  <span className="flex items-center gap-2.5">
+                    <Instagram className="h-4 w-4 text-spice-turmeric" />
+                    <span>تابعونا على Instagram</span>
+                  </span>
+                  <span dir="ltr" className="text-xs text-spice-turmeric">
+                    {SITE_CONFIG.links.instagramHandle}
+                  </span>
+                </a>
+              </div>
             </nav>
           </motion.div>
         )}
